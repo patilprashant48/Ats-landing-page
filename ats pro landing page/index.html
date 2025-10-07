@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ATS Pro Resume Builder</title>
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-J36LBSB3QG'); // Replace with your GA Measurement ID
+  </script>
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #1f3c88, #4a90e2);
+      color: white;
+      text-align: center;
+    }
+    .container {
+      background: rgba(0,0,0,0.6);
+      padding: 40px 30px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+      max-width: 400px;
+    }
+    h1 { font-size: 2rem; margin-bottom: 20px; }
+    p { font-size: 1rem; margin-bottom: 30px; }
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      font-size: 1rem;
+      font-weight: bold;
+      color: #1f3c88;
+      background: #fff;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+    .btn:hover {
+      background: #f0f0f0;
+      transform: scale(1.05);
+    }
+  </style>
+
+  <!-- Automatic Redirect after 3 seconds -->
+  <script>
+    setTimeout(() => {
+      gtag('event', 'auto_redirect', {
+        'event_category': 'Redirect',
+        'event_label': 'Auto Redirect to Builder'
+      });
+      window.location.href = "https://atspro-resume-builder-c7a9af0e.base44.app";
+    }, 3000);
+  </script>
+</head>
+<body>
+  <div class="container">
+    <h1>Welcome to ATS Pro Resume Builder</h1>
+    <p>Professional resumes made easy. You will be redirected shortly...</p>
+    <a href="https://atspro-resume-builder-c7a9af0e.base44.app" 
+       class="btn"
+       onclick="gtag('event', 'click', {'event_category': 'Redirect', 'event_label': 'Go to Builder'});">
+       Go to Builder Now
+    </a>
+  </div>
+</body>
+</html>
